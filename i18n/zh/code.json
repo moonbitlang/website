@@ -346,6 +346,15 @@
   "home.button2": {
     "message": "了解更多"
   },
+  "home.share.title": {
+    "message": "MoonBit | 为智能体打造的语言与工具链"
+  },
+  "home.share.description": {
+    "message": "编译快，代码易读。一套工具链，支持 WebAssembly、JavaScript 和原生平台。"
+  },
+  "home.share.imageAlt": {
+    "message": "MoonBit 标志"
+  },
   "playground.codesandbox.tetris.description": {
     "message": "在 MoonBit 中使用 canvas API 开发的传统俄罗斯方块游戏。你可以修改 MoonBit 代码并即时查看结果。"
   },
