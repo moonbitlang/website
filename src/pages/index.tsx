@@ -14,6 +14,8 @@
  * limitations under the License.
  */
 
+import { translate } from '@docusaurus/Translate'
+import { PageMetadata } from '@docusaurus/theme-common'
 import Layout from '@theme/Layout'
 import { useEffect } from 'react'
 
@@ -52,8 +54,32 @@ function RabbitaHome() {
 }
 
 export default function Page() {
+  const shareTitle = translate({
+    id: 'home.share.title',
+    message: 'MoonBit | The Language and Toolchain for Agents'
+  })
+  const shareDescription = translate({
+    id: 'home.share.description',
+    message:
+      'Fast builds and readable code. Target WebAssembly, JavaScript, and native platforms with one toolchain.'
+  })
+  const shareImageAlt = translate({
+    id: 'home.share.imageAlt',
+    message: 'MoonBit logo'
+  })
+
   return (
     <Layout>
+      <PageMetadata image='img/moonbit-share.png'>
+        <meta property='og:type' content='website' />
+        <meta property='og:title' content={shareTitle} />
+        <meta property='og:description' content={shareDescription} />
+        <meta property='og:image:alt' content={shareImageAlt} />
+        <meta name='twitter:card' content='summary' />
+        <meta name='twitter:title' content={shareTitle} />
+        <meta name='twitter:description' content={shareDescription} />
+        <meta name='twitter:image:alt' content={shareImageAlt} />
+      </PageMetadata>
       <main>
         <RabbitaHome />
       </main>
