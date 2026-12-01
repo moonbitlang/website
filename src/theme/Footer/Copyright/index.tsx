@@ -28,12 +28,23 @@ export default function FooterCopyright({ copyright }: Props): JSX.Element {
     <div className={clsx('footer__copyright', styles['copyright-wrapper'])}>
       {copyright}
       {location.pathname === '/' && i18n.currentLocale === 'zh' && (
-        <a
-          href='https://beian.miit.gov.cn/'
-          style={{ color: 'var(--ifm-footer-color)' }}
-        >
-          粤ICP备2026176002号-1
-        </a>
+        <>
+          <a
+            href='https://beian.miit.gov.cn/'
+            style={{ color: 'var(--ifm-footer-color)' }}
+          >
+            粤ICP备2026176002号-1
+          </a>
+          <a
+            className={styles['police-filing']}
+            href='https://beian.mps.gov.cn/#/query/webSearch?code=44030002020283'
+            rel='noreferrer'
+            target='_blank'
+          >
+            <img src='/img/index/beian.png' alt='' width={36} height={40} />
+            粤公网安备44030002020283号
+          </a>
+        </>
       )}
     </div>
   )
