@@ -48,6 +48,26 @@
   display: block;
 }
 
+/* Prevent navbar items and brand from wrapping or truncating on medium desktop viewports */
+.navbar__brand {
+  flex-shrink: 0;
+}
+
+.navbar__item,
+.navbar__link {
+  white-space: nowrap;
+}
+
+@media (min-width: 997px) and (max-width: 1100px) {
+  .navbar {
+    --ifm-navbar-item-padding-horizontal: 0.4rem;
+  }
+
+  .navbar__brand {
+    margin-right: 0.5rem;
+  }
+}
+
 /* Prevent layout collapse while the rabbita-home script loads. */
 #rabbita-home {
   min-height: calc(100vh - 60px);
