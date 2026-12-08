@@ -1,3 +1,22 @@
+.container {
+  padding: 0 0.25rem;
+}
+
 .wrapper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  color: var(--ifm-navbar-link-color);
   line-height: 1;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.wrapper:hover {
+  background-color: var(--ifm-hover-overlay);
+  color: var(--ifm-navbar-link-color);
 }

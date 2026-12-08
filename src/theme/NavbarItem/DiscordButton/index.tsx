@@ -20,10 +20,11 @@ import styles from './index.module.css'
 function DiscordIcon() {
   return (
     <svg
-      width='30px'
-      height='30px'
+      width='20'
+      height='20'
       fill='none'
       viewBox='0 0 127.14 96.36'
+      aria-hidden='true'
       xmlns='http://www.w3.org/2000/svg'
     >
       <path
@@ -38,12 +39,16 @@ function DiscordIcon() {
 
 export default function DiscordButton() {
   return (
-    <a
-      href='https://discord.gg/CVFRavvRav'
-      target='_blank'
-      className={clsx('navbar__item', 'navbar__link', styles.wrapper)}
-    >
-      <DiscordIcon />
-    </a>
+    <div className={clsx('navbar__item', styles.container)}>
+      <a
+        href='https://discord.gg/CVFRavvRav'
+        target='_blank'
+        rel='noopener noreferrer'
+        aria-label='Join MoonBit Discord'
+        className={styles.wrapper}
+      >
+        <DiscordIcon />
+      </a>
+    </div>
   )
 }

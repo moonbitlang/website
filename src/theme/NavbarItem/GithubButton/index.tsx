@@ -24,10 +24,11 @@ import { getGithubStars } from '@site/lib/utils'
 function GithubIcon() {
   return (
     <svg
-      width='24px'
-      height='24px'
+      width='16'
+      height='16'
       viewBox='0 0 32 32'
       fill='none'
+      aria-hidden='true'
       xmlns='http://www.w3.org/2000/svg'
     >
       <path
@@ -38,6 +39,37 @@ function GithubIcon() {
       ></path>
     </svg>
   )
+}
+
+function StarIcon() {
+  return (
+    <svg
+      className={styles.starIcon}
+      width='13'
+      height='13'
+      viewBox='0 0 16 16'
+      fill='none'
+      aria-hidden='true'
+      xmlns='http://www.w3.org/2000/svg'
+    >
+      <path
+        d='M8 1.5L10.02 5.59L14.54 6.25L11.27 9.43L12.04 13.93L8 11.81L3.96 13.93L4.73 9.43L1.46 6.25L5.98 5.59L8 1.5Z'
+        stroke='currentColor'
+        strokeWidth='1.35'
+        strokeLinecap='round'
+        strokeLinejoin='round'
+      />
+    </svg>
+  )
+}
+
+function formatStars(raw: string): string {
+  const num = Number(raw)
+  if (!Number.isFinite(num)) return raw
+  if (num >= 1000) {
+    return `${(num / 1000).toFixed(1).replace(/\.0$/, '')}k`
+  }
+  return String(num)
 }
 
 export default function GithubButton() {
@@ -56,22 +88,30 @@ export default function GithubButton() {
   }, [])
 
   return (
-    <div className='navbar__item'>
+    <div className={clsx('navbar__item', styles.container)}>
       <a
         href='https://github.com/moonbitlang/moonbit-docs'
         target='_blank'
-        className={clsx('navbar__link', styles.wrapper)}
+        rel='noopener noreferrer'
+        aria-label='Star MoonBit on GitHub'
+        className={styles.wrapper}
       >
-        <GithubIcon />
-        <div>
-          {translate({
-            id: 'theme.NavbarItem.GithubButton.starUs',
-            message: 'Star us'
-          })}
-        </div>
-        {stars !== '-1' && (
+        <span className={styles.labelGroup}>
+          <GithubIcon />
+          <span>
+            {translate({
+              id: 'theme.NavbarItem.GithubButton.starUs',
+              message: 'Star'
+            })}
+          </span>
+        </span>
+        {stars && stars !== '-1' && (
           <>
-            <div>⭐️ {stars}</div>
+            <span className={styles.divider} aria-hidden='true' />
+            <span className={styles.countGroup}>
+              <StarIcon />
+              <span>{formatStars(stars)}</span>
+            </span>
           </>
         )}
       </a>

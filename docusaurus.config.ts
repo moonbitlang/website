@@ -623,14 +623,14 @@ export default async (): Promise<Config> => {
             locale: ['en', 'zh']
           },
           {
-            type: 'custom-DiscordButton',
-            position: 'right',
-            locale: ['en']
-          },
-          {
             type: 'custom-GithubButton',
             position: 'right',
             locale: ['en', 'zh']
+          },
+          {
+            type: 'custom-DiscordButton',
+            position: 'right',
+            locale: ['en']
           }
         ]
       },

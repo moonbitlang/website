@@ -380,7 +380,7 @@
     "message": "使用 MoonBit 编写的贪吃蛇游戏"
   },
   "theme.NavbarItem.GithubButton.starUs": {
-    "message": "关注我们"
+    "message": "Star"
   },
   "theme.docs.DocCard.categoryDescription.plurals": {
     "message": "{count} 个项目",

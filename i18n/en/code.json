@@ -371,7 +371,7 @@
     "message": "A snake game written in MoonBit"
   },
   "theme.NavbarItem.GithubButton.starUs": {
-    "message": "Star us"
+    "message": "Star"
   },
   "theme.docs.DocCard.categoryDescription.plurals": {
     "message": "{count} items",
