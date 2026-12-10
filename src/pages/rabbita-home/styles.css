@@ -1519,6 +1519,50 @@
   #rabbita-home .hero-actions {
     justify-content: center;
   }
+
+  #rabbita-home .rdm-track-h {
+    display: flex;
+    flex-direction: column;
+  }
+
+  #rabbita-home .rdm-node-h {
+    flex-direction: row;
+    align-items: stretch;
+  }
+
+  #rabbita-home .rdm-node-h-top {
+    flex-direction: column;
+    align-items: center;
+    width: 20px;
+    flex-shrink: 0;
+    margin-bottom: 0;
+    margin-right: 16px;
+  }
+
+  #rabbita-home .rdm-h-line {
+    width: 2px;
+    height: auto;
+    flex: 1;
+  }
+
+  #rabbita-home .rdm-node-h:first-child .rdm-h-line--left {
+    background: linear-gradient(to bottom, transparent, var(--accent));
+  }
+
+  #rabbita-home .rdm-node-h:last-child .rdm-h-line--right {
+    background: linear-gradient(to bottom, var(--accent), transparent);
+  }
+
+  #rabbita-home .rdm-node-h:nth-child(2n+1) .rdm-h-line--left,
+  #rabbita-home .rdm-node-h:nth-child(2n) .rdm-h-line--right {
+    visibility: visible;
+  }
+
+  #rabbita-home .rdm-content-h {
+    flex: 1;
+    margin: 0 0 16px 0;
+    width: auto;
+  }
 }
 
 @media (max-width: 768px) {
@@ -1609,50 +1653,6 @@
 
   #rabbita-home .news-grid {
     grid-template-columns: 1fr;
-  }
-
-  #rabbita-home .rdm-track-h {
-    display: flex;
-    flex-direction: column;
-  }
-
-  #rabbita-home .rdm-node-h {
-    flex-direction: row;
-    align-items: stretch;
-  }
-
-  #rabbita-home .rdm-node-h-top {
-    flex-direction: column;
-    align-items: center;
-    width: 20px;
-    flex-shrink: 0;
-    margin-bottom: 0;
-    margin-right: 16px;
-  }
-
-  #rabbita-home .rdm-h-line {
-    width: 2px;
-    height: auto;
-    flex: 1;
-  }
-
-  #rabbita-home .rdm-node-h:first-child .rdm-h-line--left {
-    background: linear-gradient(to bottom, transparent, var(--accent));
-  }
-
-  #rabbita-home .rdm-node-h:last-child .rdm-h-line--right {
-    background: linear-gradient(to bottom, var(--accent), transparent);
-  }
-
-  #rabbita-home .rdm-node-h:nth-child(2n+1) .rdm-h-line--left,
-  #rabbita-home .rdm-node-h:nth-child(2n) .rdm-h-line--right {
-    visibility: visible;
-  }
-
-  #rabbita-home .rdm-content-h {
-    flex: 1;
-    margin: 0 0 16px 0;
-    width: auto;
   }
 
   #rabbita-home .news-card-title {
