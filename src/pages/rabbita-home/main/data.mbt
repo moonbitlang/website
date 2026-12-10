@@ -1038,7 +1038,7 @@ fn get_milestones() -> Array[Milestone] {
     ],
     zh=[
       {
-        period: "23年8月",
+        period: "2023年8月",
         title: "首发",
         items: [
           PlainText("早期工具链与多后端支持（JS、Native、Wasm）"),
@@ -1048,7 +1048,7 @@ fn get_milestones() -> Array[Milestone] {
         ],
       },
       {
-        period: "25年中",
+        period: "2025年中",
         title: "MoonBit Beta 版本",
         items: [
           HyperLink(
@@ -1058,7 +1058,7 @@ fn get_milestones() -> Array[Milestone] {
         ],
       },
       {
-        period: "26年2月",
+        period: "2026年2月",
         title: "MoonBit 0.8.0 版本",
         items: [
           PlainText("MoonBit 0.8.0 版本发布"),
