@@ -6,7 +6,7 @@ hide_table_of_contents: true
 
 MoonBit is a general-purpose programming language and toolchain designed for high performance and resource efficiency, optimized for WebAssembly (Wasm). It is developed by a young and passionate team led by Zhang Hongbo. One of the motivations behind MoonBit’s creation was Zhang’s belief that existing languages like Java, Go, and Rust do not fully leverage the security and speed advantages of the WebAssembly instruction set, particularly in cloud computing and edge computing. After its initial release with native WebAssembly support, MoonBit later added support for JavaScript, Native, and the LLVM backend.
 
-MoonBit was publicly released in August 2023 and is currently in its pre-beta stage. The compiler was [open-sourced](https://github.com/moonbitlang/moonbit-compiler) under the permissive SSPL in December 2024.
+MoonBit was first released publicly on August 18, 2023, and entered beta on June 18, 2025. The MoonBit 1.0 release candidate (RC) is now available, and the stable 1.0 release is expected in February 2027. The [compiler source code](https://github.com/moonbitlang/moonbit-compiler) was made available under the SSPL in December 2024.
 
 ## Features
 

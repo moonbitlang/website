@@ -1019,7 +1019,16 @@ fn get_milestones() -> Array[Milestone] {
         ],
       },
       {
-        period: "Mid 2026",
+        period: "Nov 2026",
+        title: "MoonBit 1.0 RC",
+        items: [
+          HyperLink(
+            "Release candidate available", "https://www.moonbitlang.com/blog/moonbit-1-0-rc/",
+          ),
+        ],
+      },
+      {
+        period: "Expected Feb 2027",
         title: "MoonBit 1.0",
         items: [
           PlainText("Ecosystem and package growth"),
@@ -1059,8 +1068,17 @@ fn get_milestones() -> Array[Milestone] {
         ],
       },
       {
-        period: "2026年中",
-        title: "MoonBit 1.0 版本",
+        period: "2026年11月",
+        title: "MoonBit 1.0 RC",
+        items: [
+          HyperLink(
+            "候选版本已发布", "https://www.moonbitlang.cn/blog/moonbit-1-0-rc/",
+          ),
+        ],
+      },
+      {
+        period: "预计 2027年2月",
+        title: "MoonBit 1.0 正式版",
         items: [
           PlainText("生态系统与包的增长"),
           PlainText("目标用户数突破 50 万"),
