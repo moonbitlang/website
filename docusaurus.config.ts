@@ -553,6 +553,10 @@ export default async (): Promise<Config> => {
                 label: 'Package Manager'
               },
               {
+                href: 'https://discuss.moonbitlang.com',
+                label: 'Forum'
+              },
+              {
                 type: 'html',
                 value: '<span>Events</span>',
                 className: 'navbar-dropdown-section'
@@ -581,6 +585,10 @@ export default async (): Promise<Config> => {
               {
                 href: 'https://mooncakes.io',
                 label: '包管理'
+              },
+              {
+                href: 'https://discuss.moonbitlang.com',
+                label: '论坛'
               },
               {
                 href: '/contributor/',
