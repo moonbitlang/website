@@ -38,3 +38,46 @@
 html[data-theme='dark'] .card__link {
   color: white;
 }
+
+.featured {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 28rem), 1fr));
+  gap: 1.5rem;
+}
+
+.featured a {
+  display: grid;
+  grid-template-columns: 33% 1fr;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1.25rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 1rem;
+  color: var(--ifm-font-color-base);
+  text-decoration: none;
+}
+
+.featured a:hover, .featured a:focus-visible {
+  border-color: var(--ifm-color-primary);
+}
+
+.featured img {
+  width: 100%;
+  border-radius: 0.6rem;
+}
+
+.featured h2 {
+  font-size: 1.35rem;
+  margin: 0.6rem 0;
+}
+
+.featured strong, .featured span {
+  color: var(--ifm-link-color);
+  font-size: 0.94rem;
+}
+
+@media (max-width: 540px) {
+  .featured a {
+    grid-template-columns: 1fr;
+  }
+}

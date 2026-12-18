@@ -123,8 +123,32 @@ const events: MeetUp[] = [
 
 export default function Page() {
   return (
-    <Layout>
+    <Layout title='MoonBit 开发者活动' description='查看 MoonBit 北京 AI 编程沙龙议程、线上开源黑客松报名与奖励，以及历届开发者活动。'>
       <main className={styles['main']}>
+        <section className={styles.section}>
+          <h1>2026 年 12 月 · 开发者活动</h1>
+          <div className={styles.featured}>
+            <a href='https://moonbitlang.github.io/Hackathon2026/events/beijing-2026-12-27/'>
+              <img src='/img/events/beijing-2026-12.png' alt='' />
+              <div>
+                <strong>北京 · 12 月 27 日 14:00–16:30</strong>
+                <h2>当 AI 开始编程，软件世界将如何改变？</h2>
+                <p>北京海淀 · 中科院软件所。五场分享，从 MoonBit 1.0 到 RISC-V 原生 AI 系统软件栈。</p>
+                <span>查看议程与免费报名 →</span>
+              </div>
+            </a>
+            <a href='https://moonbitlang.github.io/Hackathon2026/events/2026-12/'>
+              <img src='/img/events/hackathon-2026-12.jpg' alt='' />
+              <div>
+                <strong>线上 · 个人或最多 3 人组队</strong>
+                <h2>MoonBit 开源黑客松十二月赛</h2>
+                <p>初审通过可获价值 300 元的 MoonBit365 Token，项目验收通过后可获 500 元现金。</p>
+                <span>查看赛制、奖励与报名 →</span>
+              </div>
+            </a>
+          </div>
+        </section>
+
         <section className={styles['section']}>
           <h1>MoonBit MeetUp</h1>
           <div className={styles['cards']}>
