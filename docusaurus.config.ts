@@ -434,7 +434,7 @@ export default async (): Promise<Config> => {
     themeConfig: {
       announcementBar: isZh
         ? {
-            content: `🚀 <b><a href="https://moonbitlang.github.io/Hackathon2026/">2026 MoonBit 12 月黑客松</a></b> 火热报名中！个人最高奖金 7.2 万元 🎉`,
+            content: `<b><a href="https://moonbitlang.github.io/Hackathon2026/events/beijing-2026-12-27/">12.27 北京 AI 沙龙</a> ｜ <a href="https://moonbitlang.github.io/Hackathon2026/">线上开源黑客松</a></b>`,
             isCloseable: false
           }
         : {
