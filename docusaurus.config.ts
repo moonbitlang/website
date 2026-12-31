@@ -434,11 +434,11 @@ export default async (): Promise<Config> => {
     themeConfig: {
       announcementBar: isZh
         ? {
-            content: `<b><a href="https://moonbitlang.github.io/Hackathon2026/events/beijing-2026-12-27/">12.27 北京 AI 沙龙</a> ｜ <a href="https://moonbitlang.github.io/Hackathon2026/">线上开源黑客松</a></b>`,
+            content: `<b><a href="https://moonbitlang.github.io/Hackathon2026/">1 月线上开源黑客松</a></b>`,
             isCloseable: false
           }
         : {
-            content: `🚀 <b><a href="https://moonbitlang.github.io/Hackathon2026/">2026 MoonBit December Hackathon</a></b> is now open! Top individual prize of RMB 72,000 🎉`,
+            content: `🚀 <b><a href="https://moonbitlang.github.io/Hackathon2026/">MoonBit January Hackathon</a></b> is now open! Top individual prize of RMB 72,000 🎉`,
             isCloseable: false
           },
       navbar: {
@@ -571,7 +571,7 @@ export default async (): Promise<Config> => {
               },
               {
                 href: 'https://moonbitlang.github.io/Hackathon2026/',
-                label: '2026 MoonBit Annual Hackathon'
+                label: 'MoonBit Annual Hackathon'
               }
             ],
             locale: ['en']
@@ -621,7 +621,7 @@ export default async (): Promise<Config> => {
               },
               {
                 href: 'https://moonbitlang.github.io/Hackathon2026/',
-                label: '2026 MoonBit 年度黑客松'
+                label: 'MoonBit 年度黑客松'
               }
             ]
           },
